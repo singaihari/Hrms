@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — Emplix</title>
+<meta name="description" content="Simple, transparent pricing for teams of any size. Start free with 5 employees.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Emplix logo"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="pricing.html" class="active">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost btn-sm">Book a demo</a>
+      <a href="pricing.html" class="btn btn-primary btn-sm">Start free</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="#14171F" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Pricing</p>
+      <h1 style="font-size:clamp(2.1rem,4.4vw,3.2rem);">Pay for your headcount, not for each module</h1>
+      <p class="hero-sub" style="margin:0 auto;">Every plan includes attendance, leave, payroll and the mobile app. Upgrade as your team grows — nothing to migrate.</p>
+    </div>
+  </div>
+</header>
+
+<section class="tight">
+  <div class="wrap">
+    <div class="pricing-toggle">
+      <div class="switch">
+        <button id="toggle-monthly" class="active">Billed monthly</button>
+        <button id="toggle-yearly">Billed yearly <span style="opacity:.7; font-weight:500;">(2 months free)</span></button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" style="align-items:stretch;">
+
+      <div class="plan-card">
+        <h3>Free</h3>
+        <p style="font-size:0.9rem; margin-bottom:0;">For teams just getting off spreadsheets</p>
+        <div class="plan-price">$0<span>/month</span></div>
+        <a href="contact.html" class="btn btn-ghost">Start free</a>
+        <ul class="checklist">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 5 employees</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Attendance &amp; face check-in</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Leave management</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1 GB document storage</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mobile app for iOS &amp; Android</li>
+        </ul>
+      </div>
+
+      <div class="plan-card highlight">
+        <div class="plan-badge">Most popular</div>
+        <h3>Growth</h3>
+        <p style="font-size:0.9rem; margin-bottom:0;">For teams ready to drop the spreadsheets for good</p>
+        <div class="plan-price" data-monthly="$3" data-yearly="$2.50">$3<span> /employee /month</span></div>
+        <a href="contact.html" class="btn btn-primary">Start free trial</a>
+        <ul class="checklist">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Free, unlimited employees</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Payroll, payslips &amp; salary structures</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Recruitment &amp; hiring pipeline</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Goal tracking &amp; appraisals</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 3 branches</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Email support</li>
+        </ul>
+      </div>
+
+      <div class="plan-card">
+        <h3>Enterprise</h3>
+        <p style="font-size:0.9rem; margin-bottom:0;">For multi-branch and multi-country operations</p>
+        <div class="plan-price">Custom</div>
+        <a href="contact.html" class="btn btn-ghost">Talk to sales</a>
+        <ul class="checklist">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Growth, unlimited branches</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Multi-currency payroll &amp; local gateways</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Role-based access &amp; IP restrictions</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom onboarding &amp; data migration</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#FFECEA"/><path d="M8 12.5l2.5 2.5L16 9" stroke="#C91515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Dedicated account manager</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow cyan">Common questions</p>
+      <h2>Pricing FAQ</h2>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Do I need a credit card to start free?</h3>
+        <p>No. The Free plan covers up to 5 employees with no card required. Upgrade whenever you're ready to add more people.</p>
+      </div>
+      <div class="card">
+        <h3>Can I switch plans later?</h3>
+        <p>Yes — upgrades and downgrades take effect immediately and your data carries over with no migration step.</p>
+      </div>
+      <div class="card">
+        <h3>Which payment methods do you support?</h3>
+        <p>Emplix connects to a wide range of regional gateways and bank transfer, so payroll and billing both work across countries.</p>
+      </div>
+      <div class="card">
+        <h3>Is the mobile app included in every plan?</h3>
+        <p>Yes. Face check-in, leave requests and payslip access on iOS and Android are included from the Free plan up.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Still deciding? Try it with your own team.</h2>
+      <p>Start free with up to 5 employees today, no card needed.</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-white">Start free</a>
+        <a href="contact.html" class="btn btn-ghost" style="border-color:rgba(255,255,255,0.5); color:#fff;">Talk to sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.png" alt="Emplix"></div>
+        <p style="max-width:32ch;">HR software for teams who'd rather run their business than run their HR stack.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Book a demo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get started</h4>
+        <ul>
+          <li><a href="pricing.html">Start free</a></li>
+          <li><a href="contact.html">Talk to sales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Emplix. All rights reserved.</span>
+      <span>Made for teams who'd rather grow than do paperwork.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Emplix</title>
+<meta name="description" content="Talk to the Emplix team — book a demo, ask a question, or get help setting up your workspace.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Emplix logo"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost btn-sm">Book a demo</a>
+      <a href="pricing.html" class="btn btn-primary btn-sm">Start free</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="#14171F" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Contact</p>
+      <h1 style="font-size:clamp(2.1rem,4.4vw,3.2rem);">Let's set up your workspace</h1>
+      <p class="hero-sub" style="margin:0 auto;">Questions about a module, pricing, or migrating from your current system — a real person on our team will get back to you.</p>
+    </div>
+  </div>
+</header>
+
+<section class="tight">
+  <div class="wrap split-2" style="align-items:flex-start;">
+
+    <div class="form-card">
+      <h3 style="margin-bottom:20px;">Send us a message</h3>
+      <form id="contact-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="fname">Full name</label>
+            <input type="text" id="fname" name="fname" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Work email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="company">Company name</label>
+            <input type="text" id="company" name="company" placeholder="Your company">
+          </div>
+          <div class="field">
+            <label for="size">Team size</label>
+            <select id="size" name="size">
+              <option>1–5 employees</option>
+              <option>6–25 employees</option>
+              <option>26–100 employees</option>
+              <option>100+ employees</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="topic">What can we help with?</label>
+          <select id="topic" name="topic">
+            <option>General question</option>
+            <option>Book a demo</option>
+            <option>Pricing for my team</option>
+            <option>Migrating from another HR tool</option>
+            <option>Technical support</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us a bit about what you're looking for"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send message</button>
+        <p id="form-note" style="margin-top:14px; font-size:0.85rem; text-align:center;"></p>
+      </form>
+    </div>
+
+    <div>
+      <div class="contact-info-card">
+        <div class="ic ic-coral"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4z" stroke="#fff" stroke-width="1.8"/><path d="M4 7l8 6 8-6" stroke="#fff" stroke-width="1.8"/></svg></div>
+        <div>
+          <h3 style="font-size:1rem; margin-bottom:4px;">Email us</h3>
+          <p style="margin:0;">hello@emplixhr.com<br>support@emplixhr.com</p>
+        </div>
+      </div>
+      <div class="contact-info-card">
+        <div class="ic ic-cyan"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke="#fff" stroke-width="1.6"/></svg></div>
+        <div>
+          <h3 style="font-size:1rem; margin-bottom:4px;">Call sales</h3>
+          <p style="margin:0;">Mon–Fri, 9am–6pm<br>+91 98765 43210</p>
+        </div>
+      </div>
+      <div class="contact-info-card">
+        <div class="ic ic-purple"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.6-7-11a7 7 0 0 1 14 0c0 6.4-7 11-7 11z" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="10" r="2.4" stroke="#fff" stroke-width="1.6"/></svg></div>
+        <div>
+          <h3 style="font-size:1rem; margin-bottom:4px;">Head office</h3>
+          <p style="margin:0;">4th Floor, Tech Park Towers<br>Madurai, Tamil Nadu, India</p>
+        </div>
+      </div>
+      <div class="contact-info-card">
+        <div class="ic ic-ink"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <div>
+          <h3 style="font-size:1rem; margin-bottom:4px;">Response time</h3>
+          <p style="margin:0;">We reply to every message within one business day.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Before you write in</p>
+      <h2>Quick answers</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Setting up a demo</h3>
+        <p>Choose "Book a demo" in the form and tell us your team size — we'll set up a sandbox with sample data close to yours.</p>
+      </div>
+      <div class="card">
+        <h3>Existing customer support</h3>
+        <p>Already using Emplix? Email support@emplixhr.com directly with your company name for the fastest response.</p>
+      </div>
+      <div class="card">
+        <h3>Partnerships &amp; press</h3>
+        <p>Reach out through the form with "General question" and a short note — we route these to the right person by hand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.png" alt="Emplix"></div>
+        <p style="max-width:32ch;">HR software for teams who'd rather run their business than run their HR stack.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Book a demo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get started</h4>
+        <ul>
+          <li><a href="pricing.html">Start free</a></li>
+          <li><a href="contact.html">Talk to sales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Emplix. All rights reserved.</span>
+      <span>Made for teams who'd rather grow than do paperwork.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
